@@ -1,0 +1,8 @@
+<svg width="600" height="900" viewBox="0 0 600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="900" fill="#1A211C"/>
+  <rect x="22" y="22" width="556" height="856" rx="22" stroke="#3D4B3E" stroke-width="2"/>
+  <path d="M168 315C168 289.595 188.595 269 214 269H386C411.405 269 432 289.595 432 315V585C432 610.405 411.405 631 386 631H214C188.595 631 168 610.405 168 585V315Z" fill="#26342A"/>
+  <path d="M253 374L365 450L253 526V374Z" fill="#D5FF55"/>
+  <text x="300" y="702" fill="#D5FF55" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="4">REEL</text>
+  <text x="300" y="738" fill="#AAB6AA" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" letter-spacing="2">POSTER UNAVAILABLE</text>
+</svg>
